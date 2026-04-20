@@ -9,7 +9,7 @@ Modern To-Do web app with task management, filters, progress tracking, dark mode
 HTML, CSS, JavaScript  
 
 ## 🌐 Live
-(Add link)
+https://priyanshu-krs.github.io/TO-DO_LIST/
 
 ## 📄 License
 Educational use
